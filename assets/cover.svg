@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+  <title>MicroMascot from a decorative anchor to a clipped scene</title>
+  <rect width="1200" height="630" fill="#121d18"/>
+  <rect x="64" y="58" width="1072" height="514" fill="#192b21" stroke="#446653" stroke-width="2"/>
+  <text x="114" y="166" fill="#e0f0df" font-size="54" font-family="sans-serif">MicroMascot integration</text>
+  <text x="114" y="220" fill="#a3c4a8" font-size="28" font-family="monospace">Explicit habitats · Ephemeral SVG visitors</text>
+  <rect x="114" y="294" width="396" height="135" fill="#121d18" stroke="#81bb94" stroke-width="3"/>
+  <rect x="624" y="294" width="396" height="135" fill="#121d18" stroke="#81bb94" stroke-width="3"/>
+  <path d="M518 360H611M588 339L611 360 588 381" fill="none" stroke="#81bb94" stroke-width="5"/>
+  <path d="M147 389H466M655 389H990" stroke="#81bb94" stroke-width="3"/>
+  <circle cx="819" cy="362" r="19" fill="#e3a673"/>
+  <text x="147" y="465" fill="#e0f0df" font-size="25" font-family="monospace">REGISTERED ANCHOR</text>
+  <text x="657" y="465" fill="#e0f0df" font-size="25" font-family="monospace">CLIPPED SCENE</text>
+</svg>

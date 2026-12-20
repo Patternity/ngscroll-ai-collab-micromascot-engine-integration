@@ -1,0 +1,15 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/requirements/1.0.0/schema.json",
+  "schemaVersion": "1.0.0",
+  "operatingSystems": ["any"],
+  "architectures": ["any"],
+  "agentCapabilities": ["Read and edit an approved web application", "Run the existing build and browser automation"],
+  "tools": [
+    { "name": "Node.js", "necessity": "required", "version": "20 or later" },
+    { "name": "npm", "necessity": "required" },
+    { "name": "Browser with Web Animations", "necessity": "required" },
+    { "name": "Playwright", "necessity": "optional" }
+  ],
+  "network": "optional",
+  "networkNotes": "A verified local package can be used offline. Use the registry or other dependency sources only when the operator authorizes network access."
+}
