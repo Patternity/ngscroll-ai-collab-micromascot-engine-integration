@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>MicroMascot disposable rail example</title>
+<style>
+  body { max-width: 40rem; margin: 3rem auto; padding: 1rem; font: 1rem system-ui; }
+  .rail { height: 24px; border-bottom: 1px solid; margin: 2rem 0; }
+</style>
+<h1>Decorative rail</h1>
+<p>Keep the rail clear. The characters stay in this area.</p>
+<div class="rail" aria-hidden="true"></div>
+<button id="preview">Preview runner</button>
+<button id="dispose">Remove visitors</button>
+<output id="result" aria-live="polite"></output>
+<script type="module">
+  import { MascotEngine, runner } from './node_modules/@patternity/micromascot/dist/index.js';
+
+  const engine = new MascotEngine({ spawnInterval: [30000, 180000], maxActiveEvents: 1 });
+  engine.registerMascot('leaf', {
+    width: 14,
+    height: 14,
+    render(document) {
+      const namespace = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(namespace, 'svg');
+      const leaf = document.createElementNS(namespace, 'path');
+      svg.setAttribute('viewBox', '0 0 16 16');
+      leaf.setAttribute('d', 'M2 14C2 4 9 2 14 2C14 9 11 14 2 14Z');
+      leaf.setAttribute('fill', '#307048');
+      svg.append(leaf);
+      return svg;
+    },
+  });
+  engine.registerBehavior('run', runner({ duration: 1000 }));
+  engine.registerHabitat({
+    id: 'rail', element: document.querySelector('.rail'),
+    type: 'horizontal-path', behaviors: ['run'],
+  });
+  engine.start();
+
+  const preview = document.querySelector('#preview');
+  const result = document.querySelector('#result');
+  preview.addEventListener('click', async () => {
+    const event = engine.trigger({ habitat: 'rail', behavior: 'run' });
+    result.textContent = event ? (await event.finished).status : 'No eligible event';
+  });
+  document.querySelector('#dispose').addEventListener('click', () => {
+    engine.destroy();
+    preview.disabled = true;
+  });
+</script>
+</html>

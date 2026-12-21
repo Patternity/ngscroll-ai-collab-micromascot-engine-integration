@@ -20,8 +20,7 @@ surface. Keep publishing outside this task unless separately authorized.
    and horizontal clearance at each supported width.
 2. Resolve a verified package version or source revision. Verify the
    authorized artifact digest before installation. Use the application's
-   normal dependency and lockfile workflow. The 0.1.0 reference was
-   tested as a local tarball. Follow [the API guide](references/API.md).
+   normal dependency and lockfile workflow. Pin the public npm release 0.1.0. Follow [the API guide](references/API.md).
 3. Make an explicit allowlist of decorative lines, empty button edges,
    heading ledges and dedicated regions. Keep reading, form and dialog
    content outside the allowlist. Check neighboring elements and actual

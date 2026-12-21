@@ -6,7 +6,7 @@
   "id": "micromascot-engine-integration",
   "version": "0.1.0",
   "title": "MicroMascot Engine Integration",
-  "description": "Integrate and verify lightweight decorative SVG visitors in an existing web interface.",
+  "description": "Integrate lightweight decorative mascots into web interfaces using MicroMascot Engine. Design characters, register habitats, and verify contextual behaviors, accessibility, and performance.",
   "authors": [
     "Patternity"
   ],
@@ -32,7 +32,9 @@
   "requirements": "requirements.json",
   "resources": [
     "references/API.md",
-    "references/VERIFICATION.md"
+    "references/VERIFICATION.md",
+    "references/PRODUCTION.md",
+    "examples/vanilla.html"
   ],
   "evidence": [
     {
